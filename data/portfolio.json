@@ -1,0 +1,28 @@
+{
+  "studio": {
+    "name": "Studio Ember",
+    "positioning": "Creative Advertising & AI Production Studio",
+    "base": "Guwahati, India",
+    "markets": ["India", "International"]
+  },
+  "campaigns": [
+    {
+      "slug": "ethnic-fashion",
+      "title": "Every Outfit Has a Story",
+      "type": "Independent spec advertisement",
+      "video": "assets/videos/ethnic-fashion-campaign.mp4",
+      "keyVisual": "assets/images/ethnic-fashion-key-visual.jpeg",
+      "cloudinaryVideo": "",
+      "cloudinaryImage": ""
+    },
+    {
+      "slug": "aurelune-skincare",
+      "title": "The Art of Quiet Radiance",
+      "type": "Independent spec advertisement",
+      "video": "assets/videos/aurelune-skincare.mp4",
+      "keyVisual": "",
+      "cloudinaryVideo": "",
+      "cloudinaryImage": ""
+    }
+  ]
+}
